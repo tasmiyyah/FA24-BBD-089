@@ -1,0 +1,48 @@
+Shape: (26872, 5)
+Columns: ['flags', 'instruction', 'category', 'intent', 'response']
+Input text column: instruction
+Target class column: intent
+Number of classes: 27
+
+Missing values per column:
+flags          0
+instruction    0
+category       0
+intent         0
+response       0
+
+Fully duplicated rows: 0
+Duplicated instruction texts: 2237
+
+Class distribution:
+intent
+check_invoice               1000
+complaint                   1000
+contact_customer_service    1000
+edit_account                1000
+switch_account              1000
+check_payment_methods        999
+contact_human_agent          999
+delivery_period              999
+get_invoice                  999
+newsletter_subscription      999
+payment_issue                999
+registration_problems        999
+cancel_order                 998
+place_order                  998
+track_refund                 998
+change_order                 997
+check_refund_policy          997
+create_account               997
+get_refund                   997
+review                       997
+set_up_shipping_address      997
+delete_account               995
+delivery_options             995
+recover_password             995
+track_order                  995
+change_shipping_address      973
+check_cancellation_fee       950
+
+Rows left after cleaning and removing duplicates: 21906
+Smallest / largest class after cleaning: 326 / 981
